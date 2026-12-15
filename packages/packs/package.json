@@ -22,6 +22,6 @@
     "@keeper-security/secrets-manager-core": "17.4.0"
   },
   "devDependencies": {
-    "vitest": "^2.1.8"
+    "vitest": "^3.2.7"
   }
 }
